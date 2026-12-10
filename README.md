@@ -1,12 +1,7 @@
 <p align="center">
-  <img src="./assets/evil-kermit-banner.png" alt="Me: Finish current project / Also me: Start a new one" width="540" />
-</p>
-
-<h3 align="center">Hi, I'm Nafis</h3>
-
-<p align="center">Software Engineer @ Amazon · New York, NY</p>
-
-<p align="center">
+  <img src="./assets/evil-kermit-banner.png" alt="Me: Finish current project / Also me: Start a new one" width="540" /><br />
+  <strong>Hi, I'm Nafis</strong><br />
+  Software Engineer @ Amazon · New York, NY<br />
   <a href="https://nafisk.com"><img src="https://img.shields.io/badge/Website-18181B?style=flat-square&logo=googlechrome&logoColor=34D399" alt="Website" /></a>
   <a href="https://linkedin.com/in/nafisrk"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzM4QkRGOCI%2BPHBhdGggZD0iTTQuOTggMy41QzQuOTggNC44OCAzLjg3IDYgMi41IDZTMCA0Ljg4IDAgMy41IDEuMTIgMSAyLjUgMXMyLjQ4IDEuMTIgMi40OCAyLjV6TS41IDhoNFYyM2gtNFY4em03LjUgMGgzLjh2Mi4wNWguMDVjLjUzLTEgMS44My0yLjA1IDMuNzctMi4wNSA0LjAzIDAgNC43OCAyLjY1IDQuNzggNi4xVjIzaC00di03LjhjMC0xLjg2LS4wMy00LjI1LTIuNTktNC4yNS0yLjU5IDAtMi45OSAyLjAyLTIuOTkgNC4xMVYyM0g4Vjh6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
   <a href="mailto:nafisrizwank@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=F97316" alt="Email" /></a>
