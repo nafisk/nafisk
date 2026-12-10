@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/evil-kermit-banner.png" alt="Me: Finish current project / Also me: Start a new one" width="100%" /><br />
+  <img src="./assets/evil-kermit-banner.png" alt="Me: Finish current project / Also me: Start a new one" width="90%" /><br />
   <strong>Hi, I'm Nafis</strong><br />
   Software Engineer @ Amazon · New York, NY<br />
   <a href="https://nafisk.com"><img src="https://img.shields.io/badge/Website-18181B?style=flat-square&logo=googlechrome&logoColor=34D399" alt="Website" /></a>
