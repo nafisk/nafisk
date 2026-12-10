@@ -1,100 +1,89 @@
-<!-- HEADER -->
 <p align="center">
-    <img width="18%" margin="0" padding="0" src="https://cdn.pixabay.com/animation/2022/12/05/15/23/15-23-06-837_512.gif"/>
+  <img src="./assets/evil-kermit-banner.png" alt="Me: Finish current project / Also me: Start a new one" width="100%" />
 </p>
-<h3 align="center">
-    Hi, I'm Nafis 
-    </br> 
-    Software Engineer </br> CS <a align="center" href="https://www.ccny.cuny.edu/" target="_blank"> @CCNY </a>
-</h3>
 
-<!-- ABOUT ME -->
+# Hi, I'm Nafis
 
-## <img src="https://images.emojiterra.com/google/noto-emoji/unicode-15/animated/1f64c.gif" width="25" height="25"/> About Me
+Software Engineer @ Amazon · New York, NY
 
-With a background in both technical education and hands-on development, I bring a unique blend of expertise and enthusiasm to the programming world. My journey has been driven by a desire to learn, build, and grow, culminating in a diverse portfolio of projects and mentorship roles.
+<p>
+  <a href="https://nafisk.com"><img src="https://img.shields.io/badge/website-nafisk.com-18181B?style=flat-square&labelColor=0F766E&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://linkedin.com/in/nafisrk"><img src="https://img.shields.io/badge/linkedin-nafisrk-18181B?style=flat-square&labelColor=0A66C2&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0ZGRkZGRiI%2BPHBhdGggZD0iTTQuOTggMy41QzQuOTggNC44OCAzLjg3IDYgMi41IDZTMCA0Ljg4IDAgMy41IDEuMTIgMSAyLjUgMXMyLjQ4IDEuMTIgMi40OCAyLjV6TS41IDhoNFYyM2gtNFY4em03LjUgMGgzLjh2Mi4wNWguMDVjLjUzLTEgMS44My0yLjA1IDMuNzctMi4wNSA0LjAzIDAgNC43OCAyLjY1IDQuNzggNi4xVjIzaC00di03LjhjMC0xLjg2LS4wMy00LjI1LTIuNTktNC4yNS0yLjU5IDAtMi45OSAyLjAyLTIuOTkgNC4xMVYyM0g4Vjh6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+  <a href="mailto:nafisrizwank@gmail.com"><img src="https://img.shields.io/badge/email-nafisrizwank@gmail.com-18181B?style=flat-square&labelColor=C2410C&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<!-- TECHNICAL SKILLS -->
+## <img src="./assets/icons/about.svg" width="18" height="18" align="absmiddle" /> &nbsp;About Me
 
-## <img src="https://cdn3.emoji.gg/emojis/3863_gearz.gif" width="25" height="25"/> Technical Skills
+I'm a software engineer at Amazon working on Generative Recommendations and Shopping Guides. Most of my work sits across distributed backend services, Spark data pipelines, AWS cloud infrastructure, and LLM evaluation workflows. Outside of work, I build local-first developer tools and applied AI side projects for fun.
 
-- **Languages:** JavaScript, Python, Bash, C/C++, Go, Java, C#
-- **Frameworks & Libraries:** React.js, Next.js, TypeScript, Cypress.js, Jest, Flask, Tailwind CSS, React Native
-- **Skills & Technologies:** Unix/Linux, HTML/CSS, Git, GitHub Actions, Docker, AWS, Terraform, MongoDB, MySQL, Figma
-- **Learning:** Data Science and Machine Learning
+## <img src="./assets/icons/stack.svg" width="18" height="18" align="absmiddle" /> &nbsp;Stack
 
-<!-- LEADERSHIP -->
+<table>
+  <tr>
+    <td><code>languages</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=F97316" alt="Java" />
+      <img src="https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+      <img src="https://img.shields.io/badge/Scala-18181B?style=flat-square&logo=scala&logoColor=DC322F" alt="Scala" />
+      <img src="https://img.shields.io/badge/Go-18181B?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
+      <img src="https://img.shields.io/badge/Bash-18181B?style=flat-square&logo=gnubash&logoColor=4EAA25" alt="Bash" />
+    </td>
+  </tr>
+  <tr>
+    <td><code>frameworks</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/Spring%20Boot-18181B?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/Guice-18181B?style=flat-square&logo=google&logoColor=4285F4" alt="Guice" />
+      <img src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-18181B?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Flask-18181B?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask" />
+      <img src="https://img.shields.io/badge/Jest-18181B?style=flat-square&logo=jest&logoColor=C21325" alt="Jest" />
+    </td>
+  </tr>
+  <tr>
+    <td><code>backend</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/Distributed%20Systems-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzhCREY4IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjUiIHI9IjIuNSIvPjxjaXJjbGUgY3g9IjUiIGN5PSIxOSIgcj0iMi41Ii8%2BPGNpcmNsZSBjeD0iMTkiIGN5PSIxOSIgcj0iMi41Ii8%2BPHBhdGggZD0iTTEwLjUgNy4yIDYuNSAxNi44TTEzLjUgNy4ybDQgOS42TTcuNSAxOWg5Ii8%2BPC9zdmc%2B" alt="Distributed Systems" />
+      <img src="https://img.shields.io/badge/Microservices-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNjBBNUZBIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSIzIiB3aWR0aD0iNyIgaGVpZ2h0PSI3IiByeD0iMSIvPjxyZWN0IHg9IjE0IiB5PSIzIiB3aWR0aD0iNyIgaGVpZ2h0PSI3IiByeD0iMSIvPjxyZWN0IHg9IjMiIHk9IjE0IiB3aWR0aD0iNyIgaGVpZ2h0PSI3IiByeD0iMSIvPjxyZWN0IHg9IjE0IiB5PSIxNCIgd2lkdGg9IjciIGhlaWdodD0iNyIgcng9IjEiLz48L3N2Zz4%3D" alt="Microservices" />
+      <img src="https://img.shields.io/badge/Event--Driven-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkJCRjI0IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTMgMiAzIDE0aDlsLTEgOCAxMC0xMmgtOWwxLTh6Ii8%2BPC9zdmc%2B" alt="Event-Driven" />
+      <img src="https://img.shields.io/badge/Apache%20Spark-18181B?style=flat-square&logo=apachespark&logoColor=E25A1C" alt="Apache Spark" />
+      <img src="https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><code>cloud</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/AWS-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkY5OTAwIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTcuNSAxOUg5YTcgNyAwIDEgMSA2LjcxLTloMS43OWE0LjUgNC41IDAgMSAxIDAgOVoiLz48L3N2Zz4%3D" alt="AWS" />
+      <img src="https://img.shields.io/badge/Docker-18181B?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+      <img src="https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
+      <img src="https://img.shields.io/badge/CI%2FCD-18181B?style=flat-square&logo=githubactions&logoColor=2088FF" alt="CI/CD" />
+    </td>
+  </tr>
+  <tr>
+    <td><code>ai</code></td>
+    <td>
+      <img src="https://img.shields.io/badge/LLM%20Evaluation-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzREMzk5IiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjIgMTEuMDhWMTJhMTAgMTAgMCAxIDEtNS45My05LjE0Ii8%2BPHBhdGggZD0ibTkgMTEgMyAzTDIyIDQiLz48L3N2Zz4%3D" alt="LLM Evaluation" />
+      <img src="https://img.shields.io/badge/MCP-18181B?style=flat-square&logo=modelcontextprotocol&logoColor=A855F7" alt="MCP" />
+      <img src="https://img.shields.io/badge/Agents-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMzREMzk5IiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSIxMSIgd2lkdGg9IjE4IiBoZWlnaHQ9IjEwIiByeD0iMiIvPjxjaXJjbGUgY3g9IjEyIiBjeT0iNSIgcj0iMiIvPjxwYXRoIGQ9Ik0xMiA3djRNOCAxNmguMDFNMTYgMTZoLjAxIi8%2BPC9zdmc%2B" alt="Agents" />
+      <img src="https://img.shields.io/badge/Claude-18181B?style=flat-square&logo=claude&logoColor=D97757" alt="Claude" />
+      <img src="https://img.shields.io/badge/Codex-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMkRENEJGIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cG9seWxpbmUgcG9pbnRzPSI0IDE3IDEwIDExIDQgNSIvPjxsaW5lIHgxPSIxMiIgeTE9IjE5IiB4Mj0iMjAiIHkyPSIxOSIvPjwvc3ZnPg%3D%3D" alt="Codex" />
+      <img src="https://img.shields.io/badge/Prompt%20Eng-18181B?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzA4NEZDIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJtMTIgMy0xLjkgNS44YTIgMiAwIDAgMS0xLjMgMS4zTDMgMTJsNS44IDEuOWEyIDIgMCAwIDEgMS4zIDEuM0wxMiAyMWwxLjktNS44YTIgMiAwIDAgMSAxLjMtMS4zTDIxIDEybC01LjgtMS45YTIgMiAwIDAgMS0xLjMtMS4zWiIvPjwvc3ZnPg%3D%3D" alt="Prompt Engineering" />
+    </td>
+  </tr>
+</table>
 
-## <img src="https://media3.giphy.com/media/KEH88lBIcTeIH62Mhx/giphy.gif?cid=6c09b952dtpdgpdbimkizhohtrsibf72qq0fbdwqqsws1m81&ep=v1_internal_gif_by_id&rid=giphy.gif&ct=s" width="25" height="25"/> Leadership & Advocacy
+## <img src="./assets/icons/community.svg" width="18" height="18" align="absmiddle" /> &nbsp;Community
 
-- **CodePath Mentorship:** Mentoring under-represented students on Technical Interview Preparation for software engineering careers
-- **Building Online Communities:** Helping students by building the largest CS community at CCNY. Actively involved in tech communities, facilitating mentorship, networking, and career development opportunities
-- **Public Speaking:** Organized speaking events for students to understand and get more involved in tech, fostering a deeper engagement with the field
+- **Mentorship** - Coaching early-career engineers on technical interviews and career prep with CUNY Tech Prep, CodePath, and Basta
+- **CS@CCNY** - Built and grew the largest CS Discord community at City College
+- **Events & Talks** - Organizing student workshops and speaking sessions around breaking into tech
 
-<!-- PROFESSIONAL GOALS -->
+## <img src="./assets/icons/building.svg" width="18" height="18" align="absmiddle" /> &nbsp;Building
 
-## <img src="https://images.emojiterra.com/google/noto-emoji/animated-emoji/1f680.gif" width="25" height="25"/> Professional Goals
-
-- **Career Development:** Focused on advancing my career in software engineering, particularly in roles that allow me to integrate machine learning with full-stack development to build impactful products
-- **Continuous Learning:** Dedicated to ongoing professional growth by keeping up with the latest tech trends and enhancing my coding skills
-
-<!-- CONTACT -->
-
-## <img src="https://media2.giphy.com/media/efUQrWLjbgji5u1Ove/giphy.gif?cid=6c09b952iazyfa90y57by5i145fousdinkjr4viht87ebvkr&ep=v1_internal_gif_by_id&rid=giphy.gif&ct=s" width="25" height="25"/> Connect with Me
-
-- 📫 [Email](mailto:nafisrizwank@gmail.com)
-- 🔗 [LinkedIn](https://linkedin.com/in/nafisrk)
-
-<!-- WORK EXPERIENCE -->
-<details>
-  <summary>
-    <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25"> Work Experience
-  </summary>
-
-- <img src="https://i.pinimg.com/originals/01/ca/da/01cada77a0a7d326d85b7969fe26a728.jpg" width="15"> Amazon - Software Engineer  
-- <img src="https://images.crunchbase.com/image/upload/c_lpad,h_256,w_256,f_auto,q_auto:eco,dpr_1/wfsonfv0p92plryzwijf" width="15"> CodePath - Tech Fellow Manager  
-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/GoDaddy_Logo_-_The_GO.svg/2298px-GoDaddy_Logo_-_The_GO.svg.png" width="15"> GoDaddy - Software Engineering Intern  
-- <img src="https://cdn.freebiesupply.com/logos/large/2x/ups-logo-black-and-white.png" width="15"> UPS - Software Engineer Intern  
-- <img src="https://companieslogo.com/img/orig/GOOG-0ed88f7c.png?t=1633218227" width="15"> Google SWEP - Software Engineering Fellow  
-- <img src="https://whoyouknow.org/wp-content/uploads/2020/10/BASTA_BLUE-e1601922943313.png" width="50"> BASTA - Career Coach  
-- <img src="https://colorstackmerch.org/cdn/shop/files/ColorStack-Slack-Image.png?v=1679111564" width="15"> ColorStack - Software Engineering Fellow  
-- <img src="https://cunytechprep.org/ctp-logo-square.png" width="15"> CUNY Tech Prep - Software Engineering Fellow  
-- <img src="https://media.licdn.com/dms/image/D4E0BAQHvY3q904pT0w/company-logo_200_200/0/1666393186307?e=2147483647&v=beta&t=wMChHGtZxrp7ZX5lhHTfY0eMHcF-cw0Jc9YIq6asPJg" width="15"> Headstarter - Software Engineering Fellow  
-- <img src="https://cdn.icon-icons.com/icons2/2699/PNG/512/bloomberg_logo_icon_168504.png" width="15"> Bloomberg - Accelerator Summer School  
-- <img src="https://companieslogo.com/img/orig/T-cec8a3f9.png?t=1633439494" width="15"> AT&T - AT&T Technology Academy Apprentice  
-- <img src="https://www.pngmart.com/files/23/Accenture-Logo-PNG-Photo.png" width="15"> Accenture - Diversity Tech Externship  
-- <img src="https://media.licdn.com/dms/image/C560BAQHCya33E38N2Q/company-logo_200_200/0/1522074883327?e=2147483647&v=beta&t=TcobLDAO3jZAA5d0lSis_dHOpWv7n4l6aPzf5zAhOxg" width="15"> RF CUNY - Computer Science Teaching Assistant  
-- <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Microsoft_logo.svg/2048px-Microsoft_logo.svg.png" width="15"> Microsoft - Tech Resilience Program Apprentice  
-- <img src="https://companieslogo.com/img/orig/META-4767da84.png?t=1654568366" width="15"> Meta - Android Engineering Intern Lead  
-
-</details>
-
-<details>
-  <summary>🔎 More</summary>
-
-### 🏋️ HEVY Stats
-
-```text
-+--------------------------+--------+------+
-|      Lift                | Weight | Reps |
-+--------------------------+--------+------+
-| Deadlift                 |  405   |   5  |
-| Squat                    |  315   |   5  |
-| Dumbbell Bench Press     |   90   |  12  |
-| Pull Up                  |   55   |   8  |
-| Incline Dumbbell Press   |   90   |   8  |
-| Dumbbell Overhead Press  |   75   |   6  |
-+--------------------------+--------+------+
-```
-
-### 📜 Licensing & Usage Notice
-
-Any use of **my repositories or code — in part or in full — for training, fine-tuning, or developing large language models (LLMs)** is **strictly prohibited without a paid license**.
-
-If you're using my work in any LLM pipeline (research or commercial), you **must** contact me to obtain permission and arrange compensation.
-
-**Unauthorized use is a violation of my terms.**
-
-— *Nafis Khan*
-
-</details>
+- **[mdbench](https://github.com/nafisk/mdbench)** - Terminal workbench for turning Markdown instructions into repeatable local LLM evals
+- **[Speak](https://github.com/nafisk/Speak)** - Local speech-to-text and text-to-speech Mac app with Raycast controls
+- **[NotebookAI](https://github.com/nafisk/notebookai)** - Note-taking web app for organizing and searching thoughts and ideas
+- **[BRANDIT](https://github.com/nafisk/brandit)** - AI marketing assistant for generating social media copy and trending keywords
+- ... ⏳
