@@ -27,9 +27,11 @@ I'm a software engineer at Amazon working on Generative Recommendations and Shop
 
 ## <img src="./assets/icons/building.svg" width="18" height="18" align="absmiddle" /> &nbsp;Building
 
-- **[Checklist](https://github.com/nafisk/checklist)** - Agent-driven task manager with Mac and iPhone widgets and suggestions you can approve or skip
-- **[mdbench](https://github.com/nafisk/mdbench)** - Terminal workbench for turning Markdown instructions into repeatable local LLM evals
-- **[Speak](https://github.com/nafisk/Speak)** - Local speech-to-text and text-to-speech Mac app with Raycast controls
-- **[NotebookAI](https://github.com/nafisk/notebookai)** - Note-taking web app for organizing and searching thoughts and ideas
-- **[BRANDIT](https://github.com/nafisk/brandit)** - AI marketing assistant for generating social media copy and trending keywords
-- ... ⏳
+<!-- For more project icons, browse https://lucide.dev/icons/ and save the SVG in assets/icons/ with a 2.2 stroke width. -->
+
+[<img src="./assets/icons/list-checks.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp; **Checklist**](https://github.com/nafisk/checklist) - Agent-driven task manager with Mac and iPhone widgets and suggestions you can approve or skip<br />
+[<img src="./assets/icons/chart-no-axes-column.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp; **mdbench**](https://github.com/nafisk/mdbench) - Terminal workbench for turning Markdown instructions into repeatable local LLM evals<br />
+[<img src="./assets/icons/audio-lines.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp; **Speak**](https://github.com/nafisk/Speak) - Local speech-to-text and text-to-speech Mac app with Raycast controls<br />
+[<img src="./assets/icons/notebook-pen.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp; **NotebookAI**](https://github.com/nafisk/notebookai) - Note-taking web app for organizing and searching thoughts and ideas<br />
+[<img src="./assets/icons/megaphone.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp; **BRANDIT**](https://github.com/nafisk/brandit) - AI marketing assistant for generating social media copy and trending keywords<br />
+⏳ &nbsp;...
