@@ -27,6 +27,7 @@ I'm a software engineer at Amazon working on Generative Recommendations and Shop
 
 ## <img src="./assets/icons/building.svg" width="18" height="18" align="absmiddle" /> &nbsp;Building
 
+- **[Checklist](https://github.com/nafisk/checklist)** - Local-first task manager with Mac and iPhone widgets and AI suggestions you can approve or skip
 - **[mdbench](https://github.com/nafisk/mdbench)** - Terminal workbench for turning Markdown instructions into repeatable local LLM evals
 - **[Speak](https://github.com/nafisk/Speak)** - Local speech-to-text and text-to-speech Mac app with Raycast controls
 - **[NotebookAI](https://github.com/nafisk/notebookai)** - Note-taking web app for organizing and searching thoughts and ideas
