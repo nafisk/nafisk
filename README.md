@@ -29,6 +29,7 @@ I'm a software engineer at Amazon working on Generative Recommendations and Shop
 
 <!-- For more project icons, browse https://lucide.dev/icons/ and save the SVG in assets/icons/ with a 2.2 stroke width. -->
 
+[<img src="./assets/icons/gamepad-2.svg" width="18" height="18" align="absmiddle" alt="Tames repository" />][Tames]&nbsp; **[Tames]** - Game Boy Advance player for the Mac terminal with stereo sound and save states<br />
 [<img src="./assets/icons/list-checks.svg" width="18" height="18" align="absmiddle" alt="Checklist repository" />][Checklist]&nbsp; **[Checklist]** - Agent-driven task manager with Mac and iPhone widgets and suggestions you can approve or skip<br />
 [<img src="./assets/icons/chart-no-axes-column.svg" width="18" height="18" align="absmiddle" alt="mdbench repository" />][mdbench]&nbsp; **[mdbench]** - Terminal workbench for turning Markdown instructions into repeatable local LLM evals<br />
 [<img src="./assets/icons/audio-lines.svg" width="18" height="18" align="absmiddle" alt="Speak repository" />][Speak]&nbsp; **[Speak]** - Local speech-to-text and text-to-speech Mac app with Raycast controls<br />
@@ -36,6 +37,7 @@ I'm a software engineer at Amazon working on Generative Recommendations and Shop
 [<img src="./assets/icons/megaphone.svg" width="18" height="18" align="absmiddle" alt="BRANDIT repository" />][BRANDIT]&nbsp; **[BRANDIT]** - AI marketing assistant for generating social media copy and trending keywords<br />
 ⏳ &nbsp;...
 
+[Tames]: https://github.com/nafisk/Tames
 [Checklist]: https://github.com/nafisk/checklist
 [mdbench]: https://github.com/nafisk/mdbench
 [Speak]: https://github.com/nafisk/Speak
